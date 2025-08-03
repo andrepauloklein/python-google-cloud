@@ -1,6 +1,6 @@
 idade = int(input("Digite sua idade: "))
 
 if idade >= 18:
-    print("PERMITIDO")
+    print("Maior de idade")
 else:
-    print("PROIBIDO")
+    print("Menor de Idade")
