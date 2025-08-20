@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verificar Idade</title>
+</head>
+<body>
+    <h1>Digite sua idade</h1>
+    <form method="POST">
+        <input type="number" name="idade" required>
+        <button type="submit">Verificar</button>
+    </form>
+
+    {% if mensagem %}
+        <h2>{{ mensagem }}</h2>
+    {% endif %}
+</body>
+</html>
